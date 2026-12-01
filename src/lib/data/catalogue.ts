@@ -15,7 +15,6 @@ import {
   entry,
   hours,
   official,
-  operator,
   searchSource,
   social,
   weather,
