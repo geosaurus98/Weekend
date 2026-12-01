@@ -124,3 +124,10 @@ body {
   border: 3px solid rgb(255 255 255 / 0.8);
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.3);
 }
+
+/* Scroll containers must contain absolutely-positioned children (e.g. .sr-only labels),
+   otherwise they escape clipping and cause page-level horizontal overflow. */
+.overflow-x-auto,
+.overflow-y-auto {
+  position: relative;
+}

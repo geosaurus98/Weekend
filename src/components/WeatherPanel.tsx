@@ -20,7 +20,7 @@ export function WeatherPanel({ snapshot, title, compact }: { snapshot: WeatherSn
           </button>
         </div>
         <p className="mt-1 text-muted">
-          {weatherStatus.error ?? "No forecast loaded yet."} Recommendations treat weather as unknown until a forecast is available.
+          {weatherStatus.error ? `${weatherStatus.error}.` : "No forecast loaded yet."} Recommendations treat weather as unknown until a forecast is available.
         </p>
         {st && <p className="mt-1 text-xs text-muted">Sunrise {st.sunrise} · Sunset {st.sunset} (calculated)</p>}
       </div>
