@@ -23,7 +23,7 @@ Local-first: no accounts, no tracking, no ads. Your data lives in your browser (
 | DOC track/alert sync, Meetup, live routing | Planned |
 | Cross-device sync, Google Calendar write, LifeOS interface | Planned |
 
-Starter catalogue: ~60 Christchurch/Canterbury places, tracks, trips and social activities. **These are curated estimates, not live-verified** — each shows an "Estimate" badge and links to official sources. Alpine and demanding activities always show safety guidance; a good forecast is never presented as proof of safety.
+Starter catalogue: 70 Christchurch/Canterbury places, tracks, trips and social activities. **These are curated estimates, not live-verified** — each shows an "Estimate" badge and links to official sources. Alpine and demanding activities always show safety guidance; a good forecast is never presented as proof of safety.
 
 ## Setup
 
